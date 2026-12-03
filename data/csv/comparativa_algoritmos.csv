@@ -1,0 +1,4 @@
+algoritmo,parametros,n_clusters,pct_ruido,dbcv
+DBSCAN,"eps=3.619, min_samples=5",2,55.9,0.317
+HDBSCAN,"min_cluster_size=5, min_samples=5",2,46.1,0.274
+OPTICS,"min_samples=5, eps=4.0, cluster_method='dbscan'",3,50,0.27

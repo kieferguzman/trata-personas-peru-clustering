@@ -1,0 +1,39 @@
+﻿variable,dimension,description,unit,source
+densidad,socioeconomic,Population density,inhabitants/km²,CEPLAN (district indicators)
+pct_desnutricion,socioeconomic,Chronic child malnutrition,%,CEPLAN (district indicators)
+pct_anemia,socioeconomic,Child anemia prevalence,%,CEPLAN (district indicators)
+idh,socioeconomic,Human Development Index,index (0–1),CEPLAN (district indicators)
+pct_pobreza_total,socioeconomic,Overall monetary poverty,% of population,CEPLAN (district indicators)
+pct_pobreza_extrema,socioeconomic,Extreme monetary poverty,% of population,CEPLAN (district indicators)
+tasa_ocupacion,socioeconomic,Employed population as a proportion of total population (not restricted to the working-age population),proportion (0–1),"INEI, 2017 National Census (REDATAM), via CEPLAN"
+gasto_per_capita,socioeconomic,"Public budget expenditure per capita (accrued expenditure, January–December 2020)",PEN per inhabitant per year,"MEF, Consulta Amigable (SIAF), via CEPLAN"
+paquete_3_servicios_total,accessibility,"Dwellings with the three basic services: piped (public network) water, sewerage network and electricity from the public grid",dwellings (count),"INEI, 2017 National Censuses (Population, Housing and Indigenous Communities), via CEPLAN"
+pct_locales_buen_estado,accessibility,School buildings in good condition,%,"Ministry of Education (MINEDU), via CEPLAN"
+pct_locales_electricidad,accessibility,School buildings with electricity,%,"Ministry of Education (MINEDU), via CEPLAN"
+pct_locales_agua,accessibility,School buildings with drinking water,%,"Ministry of Education (MINEDU), via CEPLAN"
+pct_locales_3_servicios,accessibility,School buildings with the three basic services,%,"Ministry of Education (MINEDU), via CEPLAN"
+pct_internet_primaria,accessibility,Primary schools with internet access,%,"Ministry of Education (MINEDU), via CEPLAN"
+pct_internet_secundaria,accessibility,Secondary schools with internet access,%,"Ministry of Education (MINEDU), via CEPLAN"
+tasa_afiliacion_seguro,accessibility,"Persons affiliated to health insurance (AUS) divided by total district population (derived; district level, 2021)",proportion (0–1),"SUSALUD and MINSA, Nominal Register of Affiliates (2021), via CEPLAN"
+comisarias_por_10k_hab,accessibility,Police stations,"rate per 10,000 inhabitants (2020 population)","Ministry of the Interior (MININTER), via CEPLAN"
+T_TOTAL_tasa,complaints,Total human trafficking complaints,"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"
+T_NACIONAL_tasa,complaints,Recruitment type: national (domestic recruitment),"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"
+C_OFERTA DE TRABAJO_tasa,complaints,Recruitment method: job offer,"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"
+P4_OTRO (ESPECIFICAR)_tasa,complaints,Relationship with trafficker: other,"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"
+P5_OTRO_tasa,complaints,Person who files the complaint: other,"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"
+P3_SECUNDARIA_tasa,complaints,Victim education level: secondary,"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"
+D_FISCALIA_tasa,complaints,Case destination: referred to the Public Prosecutor's Office,"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"
+M_ENGAÑO_tasa,complaints,Means used by trafficker: deception,"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"
+F2_OTRO/ESPECIFICAR_tasa,complaints,Place of exploitation: other (specified),"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"
+F1_EXPLOTACION LABORAL_tasa,complaints,Purpose: labor exploitation,"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"
+EF_DE 12 A 17 AÑOS_tasa,complaints,Female victims aged 12–17 years,"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"
+F1_EXPLOTACION SEXUAL_tasa,complaints,Purpose: sexual exploitation,"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"
+P3_PRIMARIA_tasa,complaints,Victim education level: primary,"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"
+P4_CONOCIDO_tasa,complaints,Relationship with trafficker: acquaintance,"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"
+F1_NO IDENTIFICADO_tasa,complaints,Purpose: not identified,"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"
+C_OTRO (ESPECIFICAR)_tasa,complaints,Recruitment method: other,"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"
+P5_MADRE_tasa,complaints,Person who files the complaint: mother,"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"
+M_OTRO (ESPECIFICAR)_tasa,complaints,Means used by trafficker: other,"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"
+EF_DE 18 A 29 AÑOS_tasa,complaints,Female victims aged 18–29 years,"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"
+M_AMENAZA_tasa,complaints,Means used by trafficker: threats (scaled with P10–P90),"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"
+M_PRIVACION DE LA LIBERTAD_tasa,complaints,Means used by trafficker: deprivation of liberty (scaled with P10–P90),"rate per 10,000 inhabitants (2020 population)","Peruvian National Police (PNP), via MININTER"

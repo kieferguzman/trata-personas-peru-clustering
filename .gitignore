@@ -1,0 +1,11 @@
+# Raw data from MININTER, INEI and CEPLAN (public, not redistributed here)
+data/raw/
+
+# Files generated when running the notebooks
+salidas/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store

@@ -1,0 +1,205 @@
+ubigeo,distrito_oficial,cluster_dbscan,subcluster_noise,group,group_label
+010201,BAGUA,0,,C0,Cluster 0 – Structural vulnerability
+010205,IMAZA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+010701,BAGUA GRANDE,0,,C0,Cluster 0 – Structural vulnerability
+060101,CAJAMARCA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+060108,LOS BAÑOS DEL INCA,0,,C0,Cluster 0 – Structural vulnerability
+060601,CUTERVO,0,,C0,Cluster 0 – Structural vulnerability
+060701,BAMBAMARCA,0,,C0,Cluster 0 – Structural vulnerability
+060801,JAÉN,0,,C0,Cluster 0 – Structural vulnerability
+061001,PEDRO GÁLVEZ,0,,C0,Cluster 0 – Structural vulnerability
+130704,PACASMAYO,0,,C0,Cluster 0 – Structural vulnerability
+130809,PATAZ,-1,-1,Hotspots,Noise – Individual atypical hotspots
+130102,EL PORVENIR,0,,C0,Cluster 0 – Structural vulnerability
+130103,FLORENCIA DE MORA,-1,3,SC3,"Noise SC3 – Consolidated urban, low incidence"
+130105,LA ESPERANZA,-1,1,SC1,Noise SC1 – Intermediate consolidated urban
+130101,TRUJILLO,-1,1,SC1,Noise SC1 – Intermediate consolidated urban
+130111,VICTOR LARCO HERRERA,0,,C0,Cluster 0 – Structural vulnerability
+140101,CHICLAYO,-1,-1,Hotspots,Noise – Individual atypical hotspots
+140105,JOSÉ LEONARDO ORTIZ,0,,C0,Cluster 0 – Structural vulnerability
+140106,LA VICTORIA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+140108,MONSEFÚ,0,,C0,Cluster 0 – Structural vulnerability
+140117,PATAPO,0,,C0,Cluster 0 – Structural vulnerability
+140119,PUCALÁ,0,,C0,Cluster 0 – Structural vulnerability
+140113,REQUE,0,,C0,Cluster 0 – Structural vulnerability
+140201,FERREÑAFE,0,,C0,Cluster 0 – Structural vulnerability
+140301,LAMBAYEQUE,0,,C0,Cluster 0 – Structural vulnerability
+160206,LAGUNAS,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+160201,YURIMAGUAS,0,,C0,Cluster 0 – Structural vulnerability
+160101,IQUITOS,-1,-1,Hotspots,Noise – Individual atypical hotspots
+160108,PUNCHANA,0,,C0,Cluster 0 – Structural vulnerability
+160801,PUTUMAYO,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+200208,SAPILLICA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+200401,CHULUCANAS,0,,C0,Cluster 0 – Structural vulnerability
+200501,PAITA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+200109,LA ARENA,0,,C0,Cluster 0 – Structural vulnerability
+200101,PIURA,0,,C0,Cluster 0 – Structural vulnerability
+200114,TAMBO GRANDE,0,,C0,Cluster 0 – Structural vulnerability
+200115,VEINTISÉIS DE OCTUBRE,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+200803,BERNAL,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+200801,SECHURA,0,,C0,Cluster 0 – Structural vulnerability
+200602,BELLAVISTA,-1,1,SC1,Noise SC1 – Intermediate consolidated urban
+200603,IGNACIO ESCUDERO,0,,C0,Cluster 0 – Structural vulnerability
+200601,SULLANA,0,,C0,Cluster 0 – Structural vulnerability
+200705,LOS ÓRGANOS,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+200706,MÁNCORA,0,,C0,Cluster 0 – Structural vulnerability
+220201,BELLAVISTA,0,,C0,Cluster 0 – Structural vulnerability
+220301,SAN JOSÉ DE SISA,0,,C0,Cluster 0 – Structural vulnerability
+220401,SAPOSOA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+220504,CAYNARACHI,0,,C0,Cluster 0 – Structural vulnerability
+220601,JUANJUÍ,0,,C0,Cluster 0 – Structural vulnerability
+220101,MOYOBAMBA,0,,C0,Cluster 0 – Structural vulnerability
+220105,SORITOR,0,,C0,Cluster 0 – Structural vulnerability
+220701,PICOTA,0,,C0,Cluster 0 – Structural vulnerability
+220804,NUEVA CAJAMARCA,0,,C0,Cluster 0 – Structural vulnerability
+220805,PARDO MIGUEL,0,,C0,Cluster 0 – Structural vulnerability
+220801,RIOJA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+220809,YURACYACU,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+220909,LA BANDA DE SHILCAYO,0,,C0,Cluster 0 – Structural vulnerability
+220910,MORALES,0,,C0,Cluster 0 – Structural vulnerability
+220913,SAUCE,0,,C0,Cluster 0 – Structural vulnerability
+220901,TARAPOTO,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+221002,NUEVO PROGRESO,0,,C0,Cluster 0 – Structural vulnerability
+221001,TOCACHE,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+221005,UCHIZA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+240203,CANOAS DE PUNTA SAL,-1,-1,Hotspots,Noise – Individual atypical hotspots
+240201,ZORRITOS,-1,-1,Hotspots,Noise – Individual atypical hotspots
+240102,CORRALES,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+240101,TUMBES,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+240302,AGUAS VERDES,0,,C0,Cluster 0 – Structural vulnerability
+240301,ZARUMILLA,0,,C0,Cluster 0 – Structural vulnerability
+020101,HUARAZ,0,,C0,Cluster 0 – Structural vulnerability
+021503,CONCHUCOS,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+021801,CHIMBOTE,0,,C0,Cluster 0 – Structural vulnerability
+021809,NUEVO CHIMBOTE,0,,C0,Cluster 0 – Structural vulnerability
+021808,SANTA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+070102,BELLAVISTA,1,,C1,Cluster 1 – Urban paradox
+070101,CALLAO,-1,1,SC1,Noise SC1 – Intermediate consolidated urban
+070106,VENTANILLA,0,,C0,Cluster 0 – Structural vulnerability
+100201,AMBO,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+100501,LLATA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+100102,AMARILIS,-1,-1,Hotspots,Noise – Individual atypical hotspots
+100103,CHINCHAO,0,,C0,Cluster 0 – Structural vulnerability
+100101,HUÁNUCO,0,,C0,Cluster 0 – Structural vulnerability
+100111,PILLCO MARCA,0,,C0,Cluster 0 – Structural vulnerability
+100602,DANIEL ALOMÍA ROBLES,-1,-1,Hotspots,Noise – Individual atypical hotspots
+100604,JOSÉ CRESPO Y CASTILLO,0,,C0,Cluster 0 – Structural vulnerability
+100601,RUPA-RUPA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+100704,LA MORADA,-1,-1,Hotspots,Noise – Individual atypical hotspots
+100801,PANAO,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+100902,CODO DEL POZUZO,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+100901,PUERTO INCA,-1,-1,Hotspots,Noise – Individual atypical hotspots
+100905,YUYAPICHIS,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+120301,CHANCHAMAYO,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+120302,PERENÉ,0,,C0,Cluster 0 – Structural vulnerability
+120303,PICHANAQUI,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+120305,SAN RAMÓN,0,,C0,Cluster 0 – Structural vulnerability
+120114,EL TAMBO,0,,C0,Cluster 0 – Structural vulnerability
+120101,HUANCAYO,0,,C0,Cluster 0 – Structural vulnerability
+120121,HUAYUCACHI,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+120129,SAN AGUSTÍN,0,,C0,Cluster 0 – Structural vulnerability
+120134,SICAYA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+120502,CARHUAMAYO,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+120604,MAZAMARI,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+120606,PANGOA,0,,C0,Cluster 0 – Structural vulnerability
+120607,RÍO NEGRO,-1,-1,Hotspots,Noise – Individual atypical hotspots
+120601,SATIPO,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+120801,LA OROYA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+120805,MOROCOCHA,-1,-1,Hotspots,Noise – Individual atypical hotspots
+150102,ANCÓN,-1,-1,Hotspots,Noise – Individual atypical hotspots
+150103,ATE,-1,1,SC1,Noise SC1 – Intermediate consolidated urban
+150105,BREÑA,-1,3,SC3,"Noise SC3 – Consolidated urban, low incidence"
+150106,CARABAYLLO,0,,C0,Cluster 0 – Structural vulnerability
+150107,CHACLACAYO,0,,C0,Cluster 0 – Structural vulnerability
+150108,CHORRILLOS,-1,-1,Hotspots,Noise – Individual atypical hotspots
+150110,COMAS,-1,1,SC1,Noise SC1 – Intermediate consolidated urban
+150111,EL AGUSTINO,1,,C1,Cluster 1 – Urban paradox
+150112,INDEPENDENCIA,1,,C1,Cluster 1 – Urban paradox
+150115,LA VICTORIA,-1,2,SC2,"Noise SC2 – Dense urban, high incidence"
+150101,LIMA,-1,-1,Hotspots,Noise – Individual atypical hotspots
+150117,LOS OLIVOS,-1,2,SC2,"Noise SC2 – Dense urban, high incidence"
+150118,LURIGANCHO,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+150124,PUCUSANA,0,,C0,Cluster 0 – Structural vulnerability
+150125,PUENTE PIEDRA,0,,C0,Cluster 0 – Structural vulnerability
+150128,RÍMAC,-1,-1,Hotspots,Noise – Individual atypical hotspots
+150130,SAN BORJA,-1,-1,Hotspots,Noise – Individual atypical hotspots
+150131,SAN ISIDRO,-1,-1,Hotspots,Noise – Individual atypical hotspots
+150132,SAN JUAN DE LURIGANCHO,-1,1,SC1,Noise SC1 – Intermediate consolidated urban
+150133,SAN JUAN DE MIRAFLORES,1,,C1,Cluster 1 – Urban paradox
+150134,SAN LUIS,-1,2,SC2,"Noise SC2 – Dense urban, high incidence"
+150135,SAN MARTÍN DE PORRES,-1,2,SC2,"Noise SC2 – Dense urban, high incidence"
+150136,SAN MIGUEL,1,,C1,Cluster 1 – Urban paradox
+150137,SANTA ANITA,-1,2,SC2,"Noise SC2 – Dense urban, high incidence"
+150140,SANTIAGO DE SURCO,-1,1,SC1,Noise SC1 – Intermediate consolidated urban
+150141,SURQUILLO,-1,3,SC3,"Noise SC3 – Consolidated urban, low incidence"
+150142,VILLA EL SALVADOR,-1,1,SC1,Noise SC1 – Intermediate consolidated urban
+150143,VILLA MARÍA DEL TRIUNFO,0,,C0,Cluster 0 – Structural vulnerability
+150407,SANTA ROSA DE QUIVES,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+150605,CHANCAY,0,,C0,Cluster 0 – Structural vulnerability
+150709,HUAROCHIRÍ,-1,-1,Hotspots,Noise – Individual atypical hotspots
+150722,SAN MATEO,-1,-1,Hotspots,Noise – Individual atypical hotspots
+150732,SURCO,0,,C0,Cluster 0 – Structural vulnerability
+150801,HUACHO,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+150806,HUAURA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+190308,CONSTITUCIÓN,-1,-1,Hotspots,Noise – Individual atypical hotspots
+190301,OXAPAMPA,-1,-1,Hotspots,Noise – Individual atypical hotspots
+190306,PUERTO BERMÚDEZ,-1,-1,Hotspots,Noise – Individual atypical hotspots
+190307,VILLA RICA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+190113,YANACANCHA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+250201,RAYMONDI,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+250101,CALLERÍA,0,,C0,Cluster 0 – Structural vulnerability
+250102,CAMPOVERDE,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+250105,YARINACOCHA,0,,C0,Cluster 0 – Structural vulnerability
+250302,IRAZOLA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+250301,PADRE ABAD,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+030101,ABANCAY,0,,C0,Cluster 0 – Structural vulnerability
+030201,ANDAHUAYLAS,0,,C0,Cluster 0 – Structural vulnerability
+030602,ANCO-HUALLO,0,,C0,Cluster 0 – Structural vulnerability
+030506,CHALLHUAHUACHO,-1,-1,Hotspots,Noise – Individual atypical hotspots
+030701,CHUQUIBAMBILLA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+040101,AREQUIPA,-1,-1,Hotspots,Noise – Individual atypical hotspots
+040107,JACOBO HUNTER,0,,C0,Cluster 0 – Structural vulnerability
+040408,MACHAGUAY,-1,-1,Hotspots,Noise – Individual atypical hotspots
+040520,MAJES,0,,C0,Cluster 0 – Structural vulnerability
+040701,MOLLENDO,0,,C0,Cluster 0 – Structural vulnerability
+050101,AYACUCHO,-1,-1,Hotspots,Noise – Individual atypical hotspots
+050115,JESÚS NAZARENO,-1,-1,Hotspots,Noise – Individual atypical hotspots
+050408,LLOCHEGUA,-1,-1,Hotspots,Noise – Individual atypical hotspots
+080301,ANTA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+080401,CALCA,0,,C0,Cluster 0 – Structural vulnerability
+080601,SICUANI,0,,C0,Cluster 0 – Structural vulnerability
+080101,CUSCO,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+080105,SAN SEBASTIÁN,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+080106,SANTIAGO,-1,-1,Hotspots,Noise – Individual atypical hotspots
+080107,SAYLLA,0,,C0,Cluster 0 – Structural vulnerability
+080108,WANCHAQ,-1,-1,Hotspots,Noise – Individual atypical hotspots
+080801,ESPINAR,-1,-1,Hotspots,Noise – Individual atypical hotspots
+080910,PICHARI,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+080901,SANTA ANA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+081303,HUAYLLABAMBA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+081301,URUBAMBA,0,,C0,Cluster 0 – Structural vulnerability
+090101,HUANCAVELICA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+090701,PAMPAS,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+110101,ICA,0,,C0,Cluster 0 – Structural vulnerability
+110301,NASCA,0,,C0,Cluster 0 – Structural vulnerability
+110501,PISCO,0,,C0,Cluster 0 – Structural vulnerability
+110506,SAN ANDRÉS,0,,C0,Cluster 0 – Structural vulnerability
+170204,HUEPETUHE,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+170203,MADRE DE DIOS,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+170201,MANU,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+170302,IBERIA,0,,C0,Cluster 0 – Structural vulnerability
+170102,INAMBARI,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+170104,LABERINTO,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+170103,LAS PIEDRAS,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+170101,TAMBOPATA,-1,-1,Hotspots,Noise – Individual atypical hotspots
+180301,ILO,0,,C0,Cluster 0 – Structural vulnerability
+180101,MOQUEGUA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+210501,ILAVE,0,,C0,Cluster 0 – Structural vulnerability
+210802,ANTAUTA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+211002,ANANEA,-1,-1,Hotspots,Noise – Individual atypical hotspots
+211001,PUTINA,0,,C0,Cluster 0 – Structural vulnerability
+211101,JULIACA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
+211301,YUNGUYO,0,,C0,Cluster 0 – Structural vulnerability
+230104,CIUDAD NUEVA,0,,C0,Cluster 0 – Structural vulnerability
+230110,CRNEL.GREGORIO ALBARRACÍN LANCHIPA,-1,-1,Hotspots,Noise – Individual atypical hotspots
+230101,TACNA,-1,0,SC0,Noise SC0 – Dispersed structural vulnerability
