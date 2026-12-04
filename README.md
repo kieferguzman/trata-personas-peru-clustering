@@ -6,7 +6,7 @@ Code and derived data for the article:
 
 The workflow integrates 3,460 human trafficking complaints recorded by the Peruvian National Police (PNP, 2017–2022) with district-level socioeconomic and basic-service access indicators for 204 districts. It compares DBSCAN, HDBSCAN and OPTICS using the density-based clustering validation index (DBCV) and profiles the resulting clusters.
 
-- **Archived version (Zenodo):** https://doi.org/10.5281/zenodo.22457432
+- **Archived version (Zenodo):** https://doi.org/10.5281/zenodo.24809621
 - **Source code (GitHub):** https://github.com/kieferguzman/trata-personas-peru-clustering
 
 ## Repository contents
@@ -82,7 +82,7 @@ The code was developed with the assistance of Claude (Anthropic). The authors re
 
 ## How to cite
 
-Serafin Murga E, Guzman Veliz KS, Sanchez Garces JA, Saboya Rios N. Density-based clustering of human trafficking patterns in Peru (2017–2022) [dataset and code]. Zenodo; 2026. https://doi.org/10.5281/zenodo.22457432
+Serafin Murga E, Guzman Veliz KS, Sanchez Garces JA, Saboya Rios N. Density-based clustering of human trafficking patterns in Peru (2017–2022) [dataset and code]. Zenodo; 2026. https://doi.org/10.5281/zenodo.24809621
 
 ## Contact
 
