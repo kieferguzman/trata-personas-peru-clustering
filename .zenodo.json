@@ -1,7 +1,7 @@
 {
   "title": "Dataset and code — Density-based clustering of human trafficking patterns in Peru (2017–2022)",
   "upload_type": "dataset",
-  "version": "1.0",
+  "version": "1.0.1",
   "language": "eng",
   "license": "cc-by-4.0",
   "description": "<p>Derived district-level dataset and Python code supporting the article <em>An Intelligent Density-Based Clustering Model for Segmenting and Interpreting Prevalent Patterns of Human Trafficking in Peru</em> (submitted to <em>Discover Artificial Intelligence</em>).</p><p>Includes the 38-variable matrix for 204 Peruvian districts (scaled and unscaled), the variable dictionary, cluster assignments from DBSCAN, HDBSCAN and OPTICS, the final seven-group typology, the Jupyter notebooks for cleaning, clustering and statistical analysis (Mann–Whitney U, Kruskal–Wallis, IndVal with Benjamini–Hochberg and Holm corrections, ARI sensitivity analysis), and the script that generates Figs. 3–7. Raw data are publicly available from MININTER, INEI and CEPLAN and are not redistributed. Code is released under the MIT License.</p>",
