@@ -114,7 +114,7 @@ guardar(fig, 'Fig4')
 # --- Fig. 5: radar de los clusters 0 y 1 (desviaciones estándar respecto de la media de los 204 distritos) ---
 # Cinco de las variables con mayor tamaño del efecto en la Tabla 4 (|r| > 0.5, q < 0.05)
 variables_radar = {'idh': 'Human Development\nIndex (HDI)', 'pct_pobreza_extrema': 'Extreme poverty\n(%)',
-                   'densidad': 'Population\ndensity', 'paquete_3_servicios_total': 'Households with three\nbasic services',
+                   'densidad': 'Population\ndensity', 'paquete_3_servicios_total': 'Dwellings with the 3\nbasic services',
                    'pct_locales_agua': 'Establishments with\ndrinking water (%)'}
 cols = list(variables_radar)
 z = (X[cols] - X[cols].mean()) / X[cols].std()
@@ -146,7 +146,7 @@ guardar(fig, 'Fig5')
 # --- Fig. 6: diagramas de caja de las cuatro variables de la Tabla 6 -----------------------
 paneles = [('pct_pobreza_extrema', 'Extreme poverty (%)'),
            ('densidad', 'Population density (inhabitants/km²)'),
-           ('paquete_3_servicios_total', 'Households with three basic services (n)'),
+           ('paquete_3_servicios_total', 'Dwellings with the 3 basic services (n)'),
            ('comisarias_por_10k_hab', 'Police stations per 10,000 inhabitants')]
 fig, ejes = plt.subplots(2, 2, figsize=(174 * MM, 150 * MM))
 for ax, (var_, etiqueta), letra in zip(ejes.ravel(), paneles, 'abcd'):
